@@ -119,9 +119,11 @@ print(f"The city with the lowest temperature is: {min_temp_city}")
 
 
 temperature_array =np.array(df_weather['Temperature'])
-print(temperature_array)
-print(type(temperature_array))
-print(f"the mean temperature is: {np.mean(temperature_array)}")
+#print(temperature_array)
+#print(type(temperature_array))
+print(f"the mean temperature is: {np.mean(temperature_array):.2f}")
 print(f"the median of temperature is: {np.median(temperature_array)}")
-print(f"the standard deviation of temperature is: {np.std(temperature_array)}")
-print(f"The Range of temperature is:{np.npt(temperature_array)}")
+print(f"the standard deviation of temperature is: {np.std(temperature_array):.2f}")
+print(f"The Range of temperature is:{np.max(temperature_array)-np.min(temperature_array):.2f}")
+
+
